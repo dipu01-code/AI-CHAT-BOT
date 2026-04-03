@@ -1,0 +1,18 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap');
+
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+
+:root{
+  --bg:#060910;--surface:#0d1117;--card:#161b22;--border:#21262d;
+  --primary:#58a6ff;--primary-d:#1f6feb;--accent:#bc8cff;
+  --text:#e6edf3;--muted:#7d8590;--error:#f85149;--success:#3fb950;
+  --radius:12px;--radius-lg:20px;
+}
+
+html,body,#root{height:100%;font-family:'Inter',system-ui,sans-serif;background:var(--bg);color:var(--text);-webkit-font-smoothing:antialiased}
+body{background:radial-gradient(ellipse 80% 50% at 50% -20%,#0d1f3c 0%,transparent 70%),var(--bg);min-height:100vh}
+
+@keyframes spin{to{transform:rotate(360deg)}}
+@keyframes fadeUp{from{opacity:0;transform:translateY(20px)}to{opacity:1;transform:translateY(0)}}
+@keyframes shimmer{from{background-position:200% 0}to{background-position:-200% 0}}
+@keyframes pulseRing{0%,100%{box-shadow:0 0 0 0 rgba(88,166,255,.4)}50%{box-shadow:0 0 0 8px rgba(88,166,255,0)}}
